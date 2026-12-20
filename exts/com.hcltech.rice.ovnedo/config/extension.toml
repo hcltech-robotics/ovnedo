@@ -1,0 +1,35 @@
+[package]
+version = "0.5.0"
+title = "ovnedo"
+authors = ["HCLTech Robotics"]
+category = "Simulation"
+description = "Simulate, grab and cut cloth and soft solids alongside PhysX rigid bodies in Isaac Sim."
+keywords = ["NeDO", "cloth", "cutting", "deformable", "PhysX", "CUDA"]
+
+[dependencies]
+"isaacsim.core.simulation_manager" = {}
+"isaacsim.pip.nv" = {}
+"omni.usd" = {}
+"omni.timeline" = {}
+"omni.warp.core" = {}
+"omni.pip.compute" = {}
+"omni.isaac.ml_archive" = {}
+"omni.physics.tensors" = {}
+"usdrt.scenegraph" = {}
+"omni.kit.commands" = { optional = true }
+"omni.kit.usd_undo" = { optional = true }
+"omni.kit.window.property" = { optional = true }
+"omni.kit.property.usd" = { optional = true }
+"omni.kit.notification_manager" = { optional = true }
+"omni.kit.viewport.utility" = { optional = true }
+"omni.ui" = { optional = true }
+
+[[python.module]]
+name = "com.hcltech.rice.ovnedo"
+
+[[python.module]]
+name = "com.hcltech.rice.ovnedo.extension"
+
+[settings]
+exts."com.hcltech.rice.ovnedo".publish_fabric = true
+exts."com.hcltech.rice.ovnedo".show_properties = true

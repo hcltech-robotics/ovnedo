@@ -1,0 +1,2 @@
+newton==1.8.0
+newton-neural @ https://codeload.github.com/newton-physics/newton-neural/zip/a0099d8d2faeb7fc177c76e8a40367f9f275c210
